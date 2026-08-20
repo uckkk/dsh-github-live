@@ -1,0 +1,3 @@
+- insert:
+    - id: github-live
+      name: 'dsh-github-live'
